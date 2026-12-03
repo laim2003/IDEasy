@@ -414,4 +414,18 @@ public class AppBaseTest extends UIBasedApplicationTest {
     assertThat(welcomePane.isVisible()).as("The welcome pane should be hidden again once a tab is open").isFalse();
 
   }
+
+  /**
+   * Labels use the text styles of the design system: the welcome title is an IDEasy/Title (bold, 40px), other texts are an IDEasy/Textbody (regular, 16px).
+   */
+  @Test
+  void testDesignSystemTypographyIsApplied() {
+
+    assertThat(welcomeLabel.getFont().getSize()).as("title size").isEqualTo(40.0);
+    assertThat(welcomeLabel.getFont().getStyle()).as("title weight").containsIgnoringCase("bold");
+    for (Label textBody : new Label[] { welcomeSubtitle, statusText }) {
+      assertThat(textBody.getFont().getSize()).as("text body size of %s", textBody.getId()).isEqualTo(16.0);
+      assertThat(textBody.getFont().getStyle()).as("text body weight of %s", textBody.getId()).doesNotContainIgnoringCase("bold");
+    }
+  }
 }

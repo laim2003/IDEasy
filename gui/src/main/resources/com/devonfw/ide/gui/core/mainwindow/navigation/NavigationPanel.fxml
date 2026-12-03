@@ -32,6 +32,7 @@
     </padding>
     <Label
       maxWidth="1.7976931348623157E308"
+      styleClass="ideasy-textbody"
       text="%project"/>
     <ComboBox fx:id="projects"
       maxWidth="1.7976931348623157E308"
@@ -39,7 +40,7 @@
       prefHeight="40.0"
       prefWidth="150.0"
       promptText="%chooseProject"
-      styleClass="chooseProject"/>
+      styleClass="chooseProject, ideasy-textbody"/>
   </VBox>
 
   <VBox maxHeight="-Infinity"
@@ -50,6 +51,7 @@
     </padding>
     <Label
       maxWidth="1.7976931348623157E308"
+      styleClass="ideasy-textbody"
       text="%workspace"/>
     <ComboBox fx:id="workspaces"
       disable="true"
@@ -58,7 +60,7 @@
       prefHeight="40.0"
       prefWidth="150.0"
       promptText="%chooseWorkspace"
-      styleClass="chooseProject"
+      styleClass="chooseProject, ideasy-textbody"
       VBox.vgrow="ALWAYS"/>
   </VBox>
 
@@ -71,6 +73,7 @@
     </padding>
     <Label
       maxWidth="1.7976931348623157E308"
+      styleClass="ideasy-textbody"
       text="%language"/>
     <ComboBox fx:id="languages"
       maxWidth="1.7976931348623157E308"
@@ -78,6 +81,6 @@
       prefHeight="40.0"
       prefWidth="150.0"
       promptText="%chooseLanguage"
-      styleClass="chooseProject"/>
+      styleClass="chooseProject, ideasy-textbody"/>
   </VBox>
 </fx:root>

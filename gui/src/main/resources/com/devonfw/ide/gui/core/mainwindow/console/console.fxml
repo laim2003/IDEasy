@@ -31,14 +31,14 @@
     </padding>
 
     <HBox spacing="10" styleClass="center-left" alignment="CENTER_LEFT">
-      <Label text="%console_title" styleClass="console-title" HBox.hgrow="ALWAYS"/>
+      <Label text="%console_title" styleClass="ideasy-subtitle" HBox.hgrow="ALWAYS"/>
       <Separator orientation="VERTICAL" styleClass="vertical-separator"/>
 
       <Button fx:id="clearButton" text="%console_clear" prefWidth="60" styleClass="clear-button"/>
 
       <Region HBox.hgrow="ALWAYS"/>
 
-      <CheckBox fx:id="autoScrollCheckBox" text="%console_auto_scroll" selected="true" styleClass="checkbox"/>
+      <CheckBox fx:id="autoScrollCheckBox" text="%console_auto_scroll" selected="true" styleClass="ideasy-textbody"/>
     </HBox>
 
     <Separator/>
@@ -48,7 +48,7 @@
 
     <HBox spacing="10" styleClass="status-hbox">
       <Region HBox.hgrow="ALWAYS"/>
-      <Label fx:id="lineCountLabel" text="%console_line_count" styleClass="line-count-label"/>
+      <Label fx:id="lineCountLabel" text="%console_line_count" styleClass="line-count-label, ideasy-textbody"/>
     </HBox>
   </VBox>
 </AnchorPane>

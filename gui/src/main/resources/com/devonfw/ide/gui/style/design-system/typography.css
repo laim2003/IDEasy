@@ -1,0 +1,34 @@
+/*
+ * Typography of the IDEasy design system, taken from the text styles of our Figma board (IDEasy/Title, IDEasy/Subtitle and IDEasy/Textbody).
+ *
+ * The whole GUI uses the Inter font. Every label should use one of the text styles below by adding its style class, e.g. styleClass="ideasy-title",
+ * instead of defining its own font family, size or weight.
+ */
+.root {
+
+  -fx-font-family: "Inter";
+}
+
+/* Headline of a screen, e.g. the welcome title */
+.ideasy-title {
+
+  -fx-font-family: "Inter";
+  -fx-font-weight: bold;
+  -fx-font-size: 40px;
+}
+
+/* Heading of a section or element, e.g. the name of an IDE in the IDE launcher */
+.ideasy-subtitle {
+
+  -fx-font-family: "Inter";
+  -fx-font-weight: bold;
+  -fx-font-size: 20px;
+}
+
+/* Normal text, e.g. descriptions, field labels and status messages */
+.ideasy-textbody {
+
+  -fx-font-family: "Inter";
+  -fx-font-weight: normal;
+  -fx-font-size: 16px;
+}

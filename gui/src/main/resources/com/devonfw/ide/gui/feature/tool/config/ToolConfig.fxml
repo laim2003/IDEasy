@@ -11,10 +11,10 @@
         <padding>
           <Insets top="10.0" right="10.0" bottom="10.0" left="14.0"/>
         </padding>
-        <Label text="%tool_config.column.enable" prefWidth="40.0"/>
-        <Label text="%tool_config.column.tool" prefWidth="120.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
-        <Label text="%tool_config.column.edition" prefWidth="130.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
-        <Label text="%tool_config.column.version" prefWidth="130.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Label text="%tool_config.column.enable" styleClass="ideasy-textbody" prefWidth="40.0"/>
+        <Label text="%tool_config.column.tool" styleClass="ideasy-textbody" prefWidth="120.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Label text="%tool_config.column.edition" styleClass="ideasy-textbody" prefWidth="130.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        <Label text="%tool_config.column.version" styleClass="ideasy-textbody" prefWidth="130.0" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
       </HBox>
     </top>
     <center>
@@ -29,7 +29,7 @@
         <padding>
           <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
         </padding>
-        <Label fx:id="savedLabel" text="%tool_config.saved" styleClass="toolConfigSavedLabel" visible="false"/>
+        <Label fx:id="savedLabel" text="%tool_config.saved" styleClass="toolConfigSavedLabel, ideasy-textbody" visible="false"/>
         <Button fx:id="saveButton" text="%tool_config.save"/>
       </HBox>
     </bottom>

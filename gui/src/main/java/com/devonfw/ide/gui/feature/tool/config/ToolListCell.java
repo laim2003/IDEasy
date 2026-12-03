@@ -103,7 +103,7 @@ final class ToolListCell extends ListCell<ToolConfiguration> {
     toolNameLabel.setPrefWidth(120);
     toolNameLabel.setMaxWidth(Double.MAX_VALUE);
     HBox.setHgrow(toolNameLabel, Priority.ALWAYS);
-    toolNameLabel.getStyleClass().add("toolConfigName");
+    toolNameLabel.getStyleClass().add("ideasy-textbody");
     return toolNameLabel;
   }
 
@@ -180,7 +180,7 @@ final class ToolListCell extends ListCell<ToolConfiguration> {
     comboBox.setPrefHeight(32);
     HBox.setHgrow(comboBox, Priority.ALWAYS);
     comboBox.setEditable(true);
-    comboBox.getStyleClass().add("toolConfigCombo");
+    comboBox.getStyleClass().addAll("toolConfigCombo", "ideasy-textbody");
     return comboBox;
   }
 
