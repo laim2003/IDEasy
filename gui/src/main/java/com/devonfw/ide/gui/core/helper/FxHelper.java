@@ -1,11 +1,17 @@
 package com.devonfw.ide.gui.core.helper;
 
 import java.io.IOException;
+import java.io.InputStream;
+import java.util.List;
 
 import javafx.application.Platform;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Parent;
+import javafx.scene.text.Font;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import com.devonfw.ide.gui.core.service.NlsService;
 
@@ -13,6 +19,32 @@ import com.devonfw.ide.gui.core.service.NlsService;
  * Helper class containing tools for interacting with JavaFX
  */
 public class FxHelper {
+
+  private static final Logger LOG = LoggerFactory.getLogger(FxHelper.class);
+
+  /** Classpath folder of the fonts bundled with the GUI. */
+  private static final String FONTS_FOLDER = "/com/devonfw/ide/gui/assets/fonts/";
+
+  /** Font files bundled with the GUI: Inter in the weights used by the design system (regular for text, bold for headlines). */
+  private static final List<String> BUNDLED_FONTS = List.of("Inter-Regular.ttf", "Inter-Bold.ttf");
+
+  /**
+   * Loads the fonts bundled with the GUI, so that stylesheets can use them by their family name (e.g. {@code -fx-font-family: "Inter";}) independent of the
+   * fonts installed on the operating system. Has to be called once before the first scene is shown.
+   */
+  public static void loadBundledFonts() {
+
+    double size = Font.getDefault().getSize();
+    for (String fontFile : BUNDLED_FONTS) {
+      try (InputStream in = FxHelper.class.getResourceAsStream(FONTS_FOLDER + fontFile)) {
+        if ((in == null) || (Font.loadFont(in, size) == null)) {
+          LOG.warn("Could not load bundled font {}", fontFile);
+        }
+      } catch (IOException e) {
+        LOG.warn("Could not load bundled font {}", fontFile, e);
+      }
+    }
+  }
 
   /**
    * Allows running operations on the Fx Application Thread, but only if the call is originating from the Fx Application Thread. Idea: Some tasks that are doing

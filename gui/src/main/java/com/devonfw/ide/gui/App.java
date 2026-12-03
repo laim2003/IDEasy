@@ -17,6 +17,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import com.devonfw.ide.gui.core.context.GuiStateManager;
+import com.devonfw.ide.gui.core.helper.FxHelper;
 import com.devonfw.ide.gui.core.mainwindow.MainWindowView;
 import com.devonfw.ide.gui.core.mainwindow.MainWindowViewModel;
 import com.devonfw.ide.gui.core.modal.IdeDialog;
@@ -60,6 +61,7 @@ public class App extends Application {
     // JavaFX rethrows exceptions from start() only after the toolkit has shut down, so startup failures are reported here while a dialog can still be shown.
     try {
       this.primaryStage = primaryStage;
+      FxHelper.loadBundledFonts();
 
       final MainWindowViewModel mainWindowViewModel = new MainWindowViewModel(guiStateManager);
       final MainWindowView mainWindow = new MainWindowView(mainWindowViewModel, guiStateManager);

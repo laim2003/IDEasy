@@ -3,6 +3,7 @@
 *.png binary
 *.ico binary
 *.icns binary
+*.ttf binary
 *.zip binary
 *.tgz binary
 *.tar binary
