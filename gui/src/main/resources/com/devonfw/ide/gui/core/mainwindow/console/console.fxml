@@ -34,7 +34,7 @@
       <Label text="%console_title" styleClass="console-title" HBox.hgrow="ALWAYS"/>
       <Separator orientation="VERTICAL" styleClass="vertical-separator"/>
 
-      <Button fx:id="clearButton" text="%console_clear" prefWidth="60" styleClass="clear-button"/>
+      <Button fx:id="clearButton" text="%console_clear"/>
 
       <Region HBox.hgrow="ALWAYS"/>
 

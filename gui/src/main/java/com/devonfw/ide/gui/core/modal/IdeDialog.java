@@ -1,5 +1,6 @@
 package com.devonfw.ide.gui.core.modal;
 
+import javafx.scene.Scene;
 import javafx.scene.control.Alert;
 import javafx.scene.control.ButtonType;
 import javafx.scene.image.Image;
@@ -37,8 +38,13 @@ public class IdeDialog extends Alert {
     setTitle("IDEasy");
 
     setOnShowing(event -> {
-      Stage stage = (Stage) getDialogPane().getScene().getWindow();
+      Scene scene = getDialogPane().getScene();
+      Stage stage = (Stage) scene.getWindow();
       stage.getIcons().add(new Image(App.ICON_PATH));
+      // the dialog pane is not the root of its scene, so the design system has to be added to the scene to resolve its colors
+      if (!scene.getStylesheets().contains(App.DESIGN_SYSTEM_STYLESHEET)) {
+        scene.getStylesheets().add(App.DESIGN_SYSTEM_STYLESHEET);
+      }
     });
   }
 }

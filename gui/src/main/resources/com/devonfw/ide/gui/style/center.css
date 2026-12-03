@@ -12,25 +12,6 @@
   -fx-background-insets: 0, 1;
 }
 
-.launchButton {
-
-  -fx-background-color: -ideasy-workspace-surface;
-  -fx-text-fill: -ideasy-text-on-light-primary;
-  -fx-font-size: 14px;
-  -fx-font-family: Arial;
-  -fx-border-style: solid;
-  -fx-border-color: -ideasy-workspace-control-border;
-  -fx-border-radius: 10px;
-  -fx-background-radius: 10px;
-}
-
-.launchButton:hover {
-
-  -fx-border-color: -ideasy-primary-color;
-  -fx-background-color: -ideasy-primary-color;
-  -fx-text-fill: -ideasy-on-primary-color;
-}
-
 .workspaceElement {
 
   -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0.2, 0.0, 0.0);
@@ -69,28 +50,6 @@
   -fx-text-fill: -ideasy-text-on-light-primary;
 }
 
-.welcomeButton {
-
-  -fx-background-color: -ideasy-primary-color;
-  -fx-background-radius: 8px;
-  -fx-text-fill: -ideasy-on-primary-color;
-  -fx-font-size: 14px;
-  -fx-font-family: Arial;
-  -fx-padding: 10 16 10 16;
-  -fx-graphic-text-gap: 10;
-  -fx-cursor: hand;
-}
-
-.welcomeButton:hover {
-
-  -fx-background-color: -ideasy-primary-color-hover;
-}
-
-.welcomeButton:pressed {
-
-  -fx-background-color: -ideasy-primary-color-pressed;
-}
-
 .welcomeButtonIcon {
 
   -fx-shape: "M2 2 H18 V16 H2 Z M3.5 3.5 V14.5 H16.5 V3.5 Z M11 3.5 H16.5 V6.75 H11 Z";
@@ -109,4 +68,10 @@
   -fx-min-height: 15;
   -fx-max-width: 18;
   -fx-max-height: 15;
+}
+
+.button:disabled .welcomeButtonIcon,
+.button:disabled .welcomeToolConfigIcon {
+
+  -fx-background-color: -ideasy-workspace-disabled-text;
 }

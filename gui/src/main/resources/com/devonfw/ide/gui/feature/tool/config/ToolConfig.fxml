@@ -30,7 +30,7 @@
           <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
         </padding>
         <Label fx:id="savedLabel" text="%tool_config.saved" styleClass="toolConfigSavedLabel" visible="false"/>
-        <Button fx:id="saveButton" text="%tool_config.save"/>
+        <Button fx:id="saveButton" text="%tool_config.save" styleClass="primary"/>
       </HBox>
     </bottom>
   </BorderPane>

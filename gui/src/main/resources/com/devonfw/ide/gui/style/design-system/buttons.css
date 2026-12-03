@@ -1,3 +1,159 @@
+/*
+ * Buttons of the IDEasy design system, taken from the "Button design definitions" of our Figma board.
+ *
+ * Material-inspired buttons with 40px height, 8px corners and the IDEasy/Textbody as label:
+ * - Every button is a secondary button by default, e.g. "Cancel".
+ * - Buttons that represent a primary action, e.g. "Save", "Run" or "Apply", get the style class "primary" (styleClass="primary" in FXML).
+ *   The default button of a dialog (e.g. "OK") is a primary button automatically.
+ * - A primary action with variations, e.g. "Update this project" and "Update all projects", is a SplitMenuButton.
+ * States: hovered = 8% black overlay, pressed = 16% black overlay on the base color (Figma "State treatment").
+ */
+.button {
+
+  -fx-background-color: -ideasy-workspace-control-border, -ideasy-workspace-surface;
+  -fx-background-insets: 0, 1;
+  -fx-background-radius: 8px, 7px;
+  -fx-text-fill: -ideasy-text-on-light-primary;
+  -fx-font-size: 16px;
+  -fx-min-height: 40px;
+  -fx-padding: 0 16 0 16;
+  -fx-graphic-text-gap: 8px;
+  -fx-cursor: hand;
+}
+
+.button:hover {
+
+  -fx-background-color: -ideasy-secondary-color, rgba(0, 0, 0, 0.08);
+  -fx-background-insets: 0, 0;
+  -fx-background-radius: 8px, 8px;
+}
+
+.button:armed {
+
+  -fx-background-color: -ideasy-secondary-color, rgba(0, 0, 0, 0.16);
+  -fx-background-insets: 0, 0;
+  -fx-background-radius: 8px, 8px;
+}
+
+.button.primary,
+.button:default {
+
+  -fx-background-color: -ideasy-primary-color;
+  -fx-background-insets: 0;
+  -fx-background-radius: 8px;
+  -fx-text-fill: -ideasy-on-primary-color;
+}
+
+.button.primary:hover,
+.button:default:hover {
+
+  -fx-background-color: -ideasy-primary-color-hover;
+}
+
+.button.primary:armed,
+.button:default:armed {
+
+  -fx-background-color: -ideasy-primary-color-pressed;
+}
+
+.button:disabled,
+.button.primary:disabled,
+.button:default:disabled {
+
+  -fx-opacity: 1;
+  -fx-background-color: -ideasy-workspace-disabled-background;
+  -fx-background-insets: 0;
+  -fx-background-radius: 8px;
+  -fx-text-fill: -ideasy-workspace-disabled-text;
+}
+
+.button:focus-visible,
+.split-menu-button:focus-visible {
+
+  -fx-border-color: -ideasy-brand-deep-blue;
+  -fx-border-width: 2px;
+  -fx-border-insets: -2px;
+  -fx-border-radius: 10px;
+}
+
+/* Split button: a primary button with a separate arrow for the variations of its action */
+.split-menu-button {
+
+  -fx-background-color: -ideasy-primary-color;
+  -fx-background-insets: 0;
+  -fx-background-radius: 8px;
+  -fx-padding: 0;
+  -fx-min-height: 40px;
+  -fx-font-size: 16px;
+  -fx-cursor: hand;
+}
+
+.split-menu-button > .label {
+
+  -fx-background-color: transparent;
+  -fx-background-radius: 8px 0 0 8px;
+  -fx-text-fill: -ideasy-on-primary-color;
+  -fx-padding: 0 16 0 16;
+  -fx-graphic-text-gap: 8px;
+}
+
+.split-menu-button > .label:hover {
+
+  -fx-background-color: -ideasy-primary-color-hover;
+}
+
+.split-menu-button:armed > .label {
+
+  -fx-background-color: -ideasy-primary-color-pressed;
+}
+
+.split-menu-button > .arrow-button {
+
+  -fx-background-color: -ideasy-brand-blue-tint-border, -ideasy-primary-color;
+  -fx-background-insets: 0, 0 0 0 1;
+  -fx-background-radius: 0 8px 8px 0;
+  -fx-padding: 0 12 0 12;
+}
+
+.split-menu-button > .arrow-button:hover {
+
+  -fx-background-color: -ideasy-brand-blue-tint-border, -ideasy-primary-color-hover;
+}
+
+.split-menu-button > .arrow-button:pressed,
+.split-menu-button:showing > .arrow-button {
+
+  -fx-background-color: -ideasy-brand-blue-tint-border, -ideasy-primary-color-pressed;
+}
+
+.split-menu-button > .arrow-button > .arrow {
+
+  -fx-background-color: -ideasy-on-primary-color;
+  -fx-background-insets: 0;
+}
+
+.split-menu-button:disabled {
+
+  -fx-opacity: 1;
+  -fx-background-color: -ideasy-workspace-disabled-background;
+}
+
+.split-menu-button:disabled > .label {
+
+  -fx-text-fill: -ideasy-workspace-disabled-text;
+}
+
+.split-menu-button:disabled > .arrow-button {
+
+  -fx-background-color: -ideasy-workspace-surface, -ideasy-workspace-disabled-background;
+}
+
+.split-menu-button:disabled > .arrow-button > .arrow {
+
+  -fx-background-color: -ideasy-workspace-disabled-text;
+}
+
+/* Toggle button, e.g. the console toggle */
 .toggle-button {
 
   -fx-background-color: -ideasy-workspace-surface;

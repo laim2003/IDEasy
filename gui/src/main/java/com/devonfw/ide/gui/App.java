@@ -33,6 +33,12 @@ public class App extends Application {
    */
   public static final String ICON_PATH = "com/devonfw/ide/gui/assets/icon.png";
 
+  /**
+   * Path to the stylesheet of the IDEasy design system starting from {@code gui/src/main/resources}. The main window loads it via its FXML, other scenes (e.g.
+   * dialogs) have to add it themselves, as the design system defines its colors on the scene root.
+   */
+  public static final String DESIGN_SYSTEM_STYLESHEET = "com/devonfw/ide/gui/style/design-system/design-system.css";
+
   /** Preferred initial width of the main window content in pixels, as given by the UI design (excluding window decorations). */
   private static final double MAIN_WINDOW_WIDTH = 1295.0;
 

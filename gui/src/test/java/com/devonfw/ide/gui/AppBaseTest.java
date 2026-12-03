@@ -431,6 +431,23 @@ public class AppBaseTest extends UIBasedApplicationTest {
     assertThat(statusText.getTextFill()).as("status text uses text-color:on-light/secondary").isEqualTo(Color.web("#5A6A75"));
   }
 
+  /**
+   * Buttons use the button design of the design system: primary actions are filled with IDEasy/Primary Color and use Button Ink as text color, all other
+   * buttons are secondary buttons on a white surface. Buttons are 40px high and use the 16px text body.
+   */
+  @Test
+  void testDesignSystemButtonsAreApplied() {
+
+    Button clearButton = FxHelper.lookup(mainWindow, "#clearButton");
+
+    assertThat(backgroundColorOf(openLauncherButton)).as("primary button uses IDEasy/Primary Color").isEqualTo(Color.web("#49BEEB"));
+    assertThat(openLauncherButton.getTextFill()).as("primary button text uses Button Ink").isEqualTo(Color.web("#0A2A3A"));
+    assertThat(openLauncherButton.getHeight()).as("button height").isEqualTo(40.0);
+    assertThat(openLauncherButton.getFont().getSize()).as("button text size").isEqualTo(16.0);
+    assertThat(backgroundColorOf(clearButton)).as("secondary button uses workspace/surface").isEqualTo(Color.web("#FFFFFF"));
+    assertThat(clearButton.getTextFill()).as("secondary button text uses text-color:on-light/primary").isEqualTo(Color.web("#1B2730"));
+  }
+
   private static Paint backgroundColorOf(Region region) {
 
     return region.getBackground().getFills().getLast().getFill();

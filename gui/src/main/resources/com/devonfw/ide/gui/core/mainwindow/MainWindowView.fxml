@@ -42,14 +42,14 @@
                 </Label>
                 <Button fx:id="openLauncherButton"
                   text="%welcome_open_launcher"
-                  styleClass="welcomeButton">
+                  styleClass="primary">
                   <graphic>
                     <Region styleClass="welcomeButtonIcon"/>
                   </graphic>
                 </Button>
                 <Button fx:id="openToolConfigButton"
                   text="%welcome_open_tool_config"
-                  styleClass="welcomeButton">
+                  styleClass="primary">
                   <graphic>
                     <Region styleClass="welcomeToolConfigIcon"/>
                   </graphic>

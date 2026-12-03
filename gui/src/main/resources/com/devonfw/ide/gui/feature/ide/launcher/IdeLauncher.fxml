@@ -51,7 +51,7 @@
           HBox.hgrow="ALWAYS">
           <Button fx:id="androidStudioOpen"
             mnemonicParsing="false"
-            styleClass="launchButton"
+            styleClass="primary"
             text="%open">
             <HBox.margin>
               <Insets right="20.0"/>
@@ -90,7 +90,7 @@
           HBox.hgrow="ALWAYS">
           <Button fx:id="eclipseOpen"
             mnemonicParsing="false"
-            styleClass="launchButton"
+            styleClass="primary"
             text="%open">
             <HBox.margin>
               <Insets right="20.0"/>
@@ -129,7 +129,7 @@
           HBox.hgrow="ALWAYS">
           <Button fx:id="intellijOpen"
             mnemonicParsing="false"
-            styleClass="launchButton"
+            styleClass="primary"
             text="%open">
             <HBox.margin>
               <Insets right="20.0"/>
@@ -168,7 +168,7 @@
           HBox.hgrow="ALWAYS">
           <Button fx:id="vsCodeOpen"
             mnemonicParsing="false"
-            styleClass="launchButton"
+            styleClass="primary"
             text="%open">
             <HBox.margin>
               <Insets right="20.0"/>
